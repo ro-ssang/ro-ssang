@@ -1,6 +1,6 @@
 # 이상로
 
-Frontend Engineer. React, Next.js, React Native, TypeScript.
+Software Engineer. React, Next.js, React Native, TypeScript.
 
 - Site: [sangro.idwwt.com](https://sangro.idwwt.com)
 - Blog: [rosa520.tistory.com](https://rosa520.tistory.com)
